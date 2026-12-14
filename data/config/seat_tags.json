@@ -1,0 +1,22 @@
+[
+  {"pattern": "机构专用", "tag": "机构专用", "role": "institution"},
+  {"pattern": "沪股通专用", "tag": "北向资金", "role": "northbound"},
+  {"pattern": "深股通专用", "tag": "北向资金", "role": "northbound"},
+  {"pattern": "拉萨团结路", "tag": "拉萨天团·散户", "role": "retail_warning"},
+  {"pattern": "拉萨东环路", "tag": "拉萨天团·散户", "role": "retail_warning"},
+  {"pattern": "拉萨金融城", "tag": "拉萨天团·散户", "role": "retail_warning"},
+  {"pattern": "上海江苏路", "tag": "章盟主·一线游资", "role": "top_hotmoney"},
+  {"pattern": "建国西路", "tag": "章盟主·一线游资", "role": "top_hotmoney"},
+  {"pattern": "北京东城", "tag": "呼家楼·一线游资", "role": "top_hotmoney"},
+  {"pattern": "广渠门内大街", "tag": "呼家楼·一线游资", "role": "top_hotmoney"},
+  {"pattern": "南京太平南路", "tag": "作手新一·一线游资", "role": "top_hotmoney"},
+  {"pattern": "大连黄河路", "tag": "陈小群·一线游资", "role": "top_hotmoney"},
+  {"pattern": "西安朱雀大街", "tag": "方新侠·一线游资", "role": "top_hotmoney"},
+  {"pattern": "上海宛平南路", "tag": "炒股养家·一线游资", "role": "top_hotmoney"},
+  {"pattern": "深圳益田路", "tag": "欢乐海岸系·游资", "role": "top_hotmoney"},
+  {"pattern": "杭州五星路", "tag": "一线游资", "role": "top_hotmoney"},
+  {"pattern": "华鑫证券上海分公司", "tag": "华鑫量化", "role": "quant"},
+  {"pattern": "中金上海分公司", "tag": "中金量化", "role": "quant"},
+  {"pattern": "瑞银证券上海花园石桥路", "tag": "外资/量化", "role": "quant"},
+  {"pattern": "高盛(中国)证券上海浦东新区世纪大道", "tag": "外资/量化", "role": "quant"}
+]

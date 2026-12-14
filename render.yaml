@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: a-share-monitor
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: SHARE_MODE
+        value: "1"
+      - key: ADMIN_PIN
+        value: "xzf1888"
+      - key: TZ
+        value: "Asia/Shanghai"
